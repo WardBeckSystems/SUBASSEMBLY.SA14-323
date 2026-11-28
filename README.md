@@ -8,6 +8,8 @@ Ward-Beck Systems sub-assembly SA14-323. A circuit-board assembly used inside mo
 
 | Folder | What is in it |
 |---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
 | [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
 
 ## Boards
