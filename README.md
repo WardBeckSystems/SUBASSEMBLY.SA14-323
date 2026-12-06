@@ -14,7 +14,7 @@ Ward-Beck Systems sub-assembly SA14-323. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-323`
+- [14-323](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-323/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
